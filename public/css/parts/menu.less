@@ -1,0 +1,50 @@
+// The menu: only the chosen page is marked, as a quiet round field
+
+// A line between the menu and the content
+#layout:not(.minimal-layout) #sidebar {
+  border-right: 1px solid @gray-lighter;
+
+  &:after {
+    display: none;
+  }
+}
+
+#layout:not(.sidebar-collapsed):not(.minimal-layout) #menu {
+  .nav-level-1 > .nav-item {
+    margin: 0 .5em;
+    border-radius: @radius;
+
+    > a {
+      border-radius: @radius;
+    }
+  }
+
+  .nav-level-2 > .nav-item > a {
+    border-radius: @radius;
+  }
+}
+
+#menu ul:not(.nav-level-2) > .selected > a {
+  color: @text-color;
+
+  > .icon {
+    color: @icinga-blue;
+    opacity: 1;
+  }
+}
+
+// Icinga makes the gear dark when the user beside it is chosen
+#layout:not(.sidebar-collapsed) #menu .config-menu .user-nav-item.active.selected + .config-nav-item > button {
+  color: @menu-color;
+}
+
+// No arrows
+#menu ul:not(.nav-level-2) > .selected > a::after,
+#menu .nav-level-2 > .nav-item.active::after {
+  display: none;
+}
+
+// The small menu has no names, so it marks the section of the chosen page
+#layout.sidebar-collapsed #menu .nav-level-1 > .nav-item.active {
+  background-color: @menu-highlight-color;
+}

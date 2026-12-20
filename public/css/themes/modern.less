@@ -1,0 +1,16 @@
+// modern: a calm theme with a dark and a light mode, see ../parts/
+@import "../parts/dark.less";
+@import "../parts/light.less";
+@import "../parts/type.less";
+@import "../parts/spacing.less";
+@import "../parts/menu.less";
+@import "../parts/controls.less";
+@import "../parts/frames.less";
+
+// How round fields, buttons and rows are
+@radius: .5em;
+
+// Icinga offers the light mode only if this file has the variable below, see PreferenceForm
+@light-mode: {
+  @modern-light();
+};

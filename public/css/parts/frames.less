@@ -1,0 +1,42 @@
+// Quiet frames: thin lines and round corners
+
+#layout .badge,
+#layout .state-badge {
+  border-radius: @radius;
+  font-weight: 600;
+}
+
+// The chosen and the hovered row of a list are rounded
+#layout .content > .item-list {
+  margin: 0 .5em;
+
+  > .list-item {
+    padding-left: .5em;
+    padding-right: .5em;
+    border-radius: @radius;
+  }
+}
+
+#layout .donut-container {
+  padding: 1em;
+  background: @menu-bg-color;
+  border-color: @gray-lighter;
+  border-radius: @radius * 1.5;
+}
+
+#layout .object-detail :not(.caption) > .plugin-output {
+  padding: .75em 1em;
+  background: @gray-lightest;
+  border: 1px solid @gray-lighter;
+  border-radius: @radius;
+}
+
+// Thin scrollbars in the colors of the theme
+#layout {
+  scrollbar-color: @gray-light transparent;
+
+  .container,
+  .content {
+    scrollbar-width: thin;
+  }
+}
